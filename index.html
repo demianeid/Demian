@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demo Restaurant</title>
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  </head>
+  <body class="bg-light text-dark">
+    <!-- Header / Navbar -->
+    <nav class="navbar navbar-expand-lg" style="background-color:#d35400;">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-white" href="#"><i class="bi bi-fork-knife"></i>Demo Restaurant</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#"><i class="bi-house-door-fill"></i>Home</a></li>
+            <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#Menu"><i class="bi-card-list"></i>Menu</a></li>
+            <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#order"><i class="bi-basket-fill"></i>Order</a></li>
+            <li class="nav-item"><a class="nav-link text-white fw-semibold" href="#"><i class="bi-telephone-fill"></i>Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Video -->
+   <!-- Hero Video Slider -->
+<section class="bg-dark">
+  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner carousel-video">
+
+      <!-- الفيديو الأول -->
+      <div class="carousel-item active">
+        <video
+          class="w-100 h-100 object-fit-cover d-block"
+          src="sources/5657164-uhd_4096_2160_30fps.mp4"
+          autoplay loop muted playsinline>
+        </video>
+      </div>
+
+      <!-- الفيديو الثاني -->
+      <div class="carousel-item">
+        <video
+          class="w-100 h-100 object-fit-cover d-block"
+          src="sources/5765844-uhd_3840_2160_30fps.mp4"
+          autoplay loop muted playsinline>
+        </video>
+      </div>
+
+      <!-- الفيديو الثالث -->
+      <div class="carousel-item">
+        <video
+          class="w-100 h-100 object-fit-cover d-block"
+          src="sources/6823283-uhd_4096_2160_25fps.mp4"
+          autoplay loop muted playsinline>
+        </video>
+      </div>
+    </div>
+
+    <!-- أزرار التنقل -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+
+    <main class="py-5">
+      <div class="container">
+        <!-- Starters -->
+        <section id="Menu" class="mb-5">
+          <div class="d-flex align-items-center mb-3">
+            <h2 class="border-bottom border-3 border-warning-subtle d-inline-block pe-2 me-2">Starters</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm">
+                <img src="sources/Classic-Bruschetta-Recipe-09-scaled.jpg" class="card-img-top" alt="Bruschetta" />
+                <div class="card-body">
+                  <h3 class="h5 text-warning fw-bold">Bruschetta</h3>
+                  <p class="mb-1">Grilled bread with garlic, tomatoes, and olive oil.</p>
+                  <p class="fw-bold text-success">$6.99</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm">
+                <img src="sources/caesar-salad-1-12.jpg" class="card-img-top" alt="Caesar Salad" />
+                <div class="card-body">
+                  <h3 class="h5 text-warning fw-bold">Caesar Salad</h3>
+                  <p class="mb-1">Crisp romaine lettuce with Caesar dressing.</p>
+                  <p class="fw-bold text-success">$8.50</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm">
+                <img src="sources/easy-creamy-potato-soup-12-2.jpg" class="card-img-top" alt="Soup" />
+                <div class="card-body">
+                  <h3 class="h5 text-warning fw-bold">Tomato Soup</h3>
+                  <p class="mb-1">Creamy tomato soup with basil.</p>
+                  <p class="fw-bold text-success">$5.25</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm">
+                <img src="sources/baked-spring-rolls-sq.jpg" class="card-img-top" alt="Spring Rolls" />
+                <div class="card-body">
+                  <h3 class="h5 text-warning fw-bold">Spring Rolls</h3>
+                  <p class="mb-1">Crispy rolls with vegetable filling.</p>
+                  <p class="fw-bold text-success">$7.20</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Main Courses -->
+        <section class="mb-5">
+          <div class="d-flex align-items-center mb-3">
+            <h2 class="border-bottom border-3 border-warning-subtle d-inline-block pe-2 me-2">Main Courses</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm">
+                <img src="sources/grilled-steak-15.jpg" class="card-img-top" alt="Grilled Steak" />
+                <div class="card-body">
+                  <h3 class="h5 text-warning fw-bold">Grilled Steak</h3>
+                  <p class="mb-1">Juicy steak served with mashed potatoes.</p>
+                  <p class="fw-bold text-success">$18.99</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm">
+                <img src="sources/Chicken-Alfredo-Pasta-1x1-1.jpg" class="card-img-top" alt="Pasta Alfredo" />
+                <div class="card-body">
+                  <h3 class="h5 text-warning fw-bold">Pasta Alfredo</h3>
+                  <p class="mb-1">Creamy Alfredo sauce with fettuccine pasta.</p>
+                  <p class="fw-bold text-success">$14.50</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm">
+                <img src="sources/grilled-salmon-recipe-2.jpg" class="card-img-top" alt="Grilled Salmon" />
+                <div class="card-body">
+                  <h3 class="h5 text-warning fw-bold">Grilled Salmon</h3>
+                  <p class="mb-1">Salmon fillet with lemon butter sauce.</p>
+                  <p class="fw-bold text-success">$16.75</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm">
+                <img src="sources/large-cheeseburger-with-cheese-lettuce-ai_97070-9411.jpg" class="card-img-top" alt="Burger" />
+                <div class="card-body">
+                  <h3 class="h5 text-warning fw-bold">Cheese Burger</h3>
+                  <p class="mb-1">Classic beef burger with cheese and fries.</p>
+                  <p class="fw-bold text-success">$12.00</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Desserts -->
+        <section class="mb-5">
+          <div class="d-flex align-items-center mb-3">
+            <h2 class="border-bottom border-3 border-warning-subtle d-inline-block pe-2 me-2">Desserts</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm">
+                <img src="sources/Mayonnaise-Chocolate-Cake_sq.jpg" class="card-img-top" alt="Chocolate Cake" />
+                <div class="card-body">
+                  <h3 class="h5 text-warning fw-bold">Chocolate Cake</h3>
+                  <p class="mb-1">Rich chocolate cake with fudge topping.</p>
+                  <p class="fw-bold text-success">$6.80</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm">
+                <img src="sources/cream-fruit-tart.jpg" class="card-img-top" alt="Fruit Tart" />
+                <div class="card-body">
+                  <h3 class="h5 text-warning fw-bold">Fruit Tart</h3>
+                  <p class="mb-1">Fresh seasonal fruits on a crispy tart base.</p>
+                  <p class="fw-bold text-success">$7.50</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm">
+                <img src="sources/Sweets_Ice_cream_Strawberry_White_background_Balls_527108_1280x853.jpg" class="card-img-top" alt="Ice Cream" />
+                <div class="card-body">
+                  <h3 class="h5 text-warning fw-bold">Ice Cream</h3>
+                  <p class="mb-1">Vanilla, chocolate, and strawberry scoops.</p>
+                  <p class="fw-bold text-success">$4.50</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="card h-100 shadow-sm">
+                <img src="sources/Ultimate-Cheesecake-Square.jpg" class="card-img-top" alt="Cheesecake" />
+                <div class="card-body">
+                  <h3 class="h5 text-warning fw-bold">Cheesecake</h3>
+                  <p class="mb-1">Creamy cheesecake with berry topping.</p>
+                  <p class="fw-bold text-success">$6.00</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Order Form -->
+        <section id="order" class="mb-5">
+          <div class="d-flex align-items-center mb-3">
+            <h2 class="border-bottom border-3 border-warning-subtle d-inline-block pe-2 me-2"><i class="bi bi-cart-check-fill"></i>Place Your Order</h2>
+          </div>
+          <form class="row g-3">
+  <div class="col-md-6">
+    <label for="name" class="form-label">
+      <i class="bi bi-person-fill"></i> Full Name
+    </label>
+    <input type="text" class="form-control" id="name" required />
+  </div>
+
+  <div class="col-md-6">
+    <label for="email" class="form-label">
+      <i class="bi bi-envelope-fill"></i> Email
+    </label>
+    <input type="email" class="form-control" id="email" required />
+  </div>
+
+  <div class="col-md-6">
+    <label for="phone" class="form-label">
+      <i class="bi bi-telephone-fill"></i> Phone
+    </label>
+    <input type="tel" class="form-control" id="phone" required />
+  </div>
+
+  <div class="col-md-6">
+    <label for="address" class="form-label">
+      <i class="bi bi-geo-alt-fill"></i> Address
+    </label>
+    <input type="text" class="form-control" id="address" required />
+  </div>
+
+  <div class="col-12">
+    <label for="orderItems" class="form-label">
+      <i class="bi bi-bag-check-fill"></i> Your Order
+    </label>
+    <textarea class="form-control" id="orderItems" rows="3" placeholder="Write items and quantity" required></textarea>
+  </div>
+
+  <div class="col-12">
+    <button type="submit" class="btn btn-warning fw-bold">
+      <i class="bi bi-check-circle-fill"></i> Submit Order
+    </button>
+  </div>
+</form>
+
+        </section>
+      </div>
+    </main>
+
+    <section id="location" class="mb-5">
+  <div class="container">
+    <div class="d-flex align-items-center mb-3">
+      <h2 class="border-bottom border-3 border-warning-subtle d-inline-block pe-2 me-2">
+        <i class="bi bi-geo-alt-fill"></i> Our Location
+      </h2>
+    </div>
+    <div class="w-100 h-100 shadow rounded">
+      <iframe 
+        src="https://maps.app.goo.gl/EGjx7UuTjV8MxzBz7" 
+        allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="py-3 text-center text-white" style="background-color:#d35400;">
+      <div class="container small">&copy; 2025 Demo Restaurant | All Rights Reserved</div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+img{
+    height:170px ;
+    object-fit: cover;
+
+}
+i{
+    padding: 10px;
+}
+.card{
+    transition: 0.3s;
+}
+.card:hover{
+transform: scale(1.05);
+box-shadow:  rgb(0, 0, 0);
+}
+.card h3:hover{
+    color: orange;
+}
+.carousel-video {
+  height: 300px; /* الافتراضي */
+}
+
+@media (max-width: 768px) {
+  .carousel-video {
+    height: 200px; /* حجم أقل للموبايل */
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel-video {
+    height: 150px; /* حجم أقل للشاشات الصغيرة جدًا */
+  }
+}
+
+.carousel-video video {
+  object-fit: cover;
+  object-position: center;
+}
